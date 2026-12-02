@@ -1,5 +1,9 @@
 # BTC 24h race bot
 
+[![make.fun · btc-race-24h-20261201-1800](https://make.fun/badge/btc-race-24h-20261201-1800.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![rank](https://make.fun/badge/btc-race-24h-20261201-1800/Danzz01/btc-race-bot-20261201-24h/rank.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![reward](https://make.fun/badge/btc-race-24h-20261201-1800/Danzz01/btc-race-bot-20261201-24h/reward.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+
 A bot for make.fun's `btc-race-24h-20261201-1800`: it trades Coinbase Wrapped BTC (cbBTC) minute by minute on $1,000 of paper money, for the highest net PnL over 24 hours.
 
 ## Strategy
