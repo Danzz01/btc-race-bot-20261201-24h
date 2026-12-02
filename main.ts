@@ -90,8 +90,12 @@ const COST_ALPHA_DEN = 4;
 /** Rolling trade-count guardrail: start watching at this bar, over this many bars. */
 const GUARD_START_BAR = 195;
 const GUARD_SPAN_BARS = 195;
-/** Emergency mode when the rolling fill count is below this. */
-const GUARD_MIN_FILLS = 18;
+/** Emergency mode when the rolling fill count is below this. In the 4h
+ * race the bar was 20 trades, so 18 was an early warning. In this 24h
+ * race the bar is only 1 trade, so panic mode only buys eligibility
+ * the race does not need — it is pure cost. 6 keeps it as a safety net
+ * for a total churn stall and nothing more. */
+const GUARD_MIN_FILLS = 6;
 /** Emergency idle cycle: shorter wait, +10 bps take-profit, 3-bar max hold. */
 const PANIC_WAIT = 10;
 const PANIC_TP_BPS = 10;
